@@ -1,0 +1,11 @@
+/* Tailwind v4 */
+@import "tailwindcss";
+
+/* small global defaults (equivalent to your old <style> in HTML) */
+:root { color-scheme: light; }
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", sans-serif;
+}
