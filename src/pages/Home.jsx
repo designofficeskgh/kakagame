@@ -1,13 +1,5 @@
 import { Link } from "react-router-dom";
-
-const games = [
-  {
-    path: "/games/sudoku",
-    title: "数独",
-    desc: "待ち時間に気楽にチャレンジ",
-    tag: "1人用 / ロジック",
-  },
-];
+import games from "../data/games";
 
 export default function Home() {
   return (
@@ -41,8 +33,10 @@ export default function Home() {
         </div>
 
         <footer className="mt-8 text-xs text-slate-500">
-          追加方法：<code className="rounded bg-slate-100 px-1 py-0.5">src/games</code> にフォルダ追加 →
-          <code className="rounded bg-slate-100 px-1 py-0.5">App.jsx</code> に Route 1行追加 → この配列に1行追加。
+          追加方法：
+          <code className="rounded bg-slate-100 px-1 py-0.5">src/games</code> にフォルダ追加 →
+          <code className="rounded bg-slate-100 px-1 py-0.5">App.jsx</code> に Route 1行追加 →
+          <code className="rounded bg-slate-100 px-1 py-0.5">src/data/games.js</code> に1行追加。
         </footer>
       </div>
     </div>
