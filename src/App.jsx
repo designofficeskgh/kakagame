@@ -7,6 +7,8 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/games/sudoku" element={<SudokuPage />} />
+      <Route path="/" element={<Home />} />
+      <Route path="/games/letterring" element={<LetterRingPage />} />
       {/* 将来: ここにゲームを増やすだけ */}
       {/* <Route path="/games/hit-and-blow" element={<HitAndBlowPage />} /> */}
     </Routes>
