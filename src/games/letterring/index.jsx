@@ -1,6 +1,2 @@
-import React from 'react';
-import Game from './Game';
+export { default } from "./LetterRingPage.jsx";
 
-export default function LetterRing() {
-  return <Game />;
-}
